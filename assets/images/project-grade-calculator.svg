@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" role="img" aria-labelledby="gradeCalcTitle">
+  <title id="gradeCalcTitle">Grade Calculator Preview Placeholder</title>
+  <rect width="640" height="380" fill="#101010"/>
+  <rect x="130" y="28" width="380" height="324" rx="12" fill="#151515" stroke="#D4AF37" stroke-opacity="0.28"/>
+  <rect x="166" y="54" width="200" height="14" rx="4" fill="#E5C78B"/>
+  <rect x="166" y="76" width="150" height="8" rx="3" fill="#A3A3A3" fill-opacity="0.45"/>
+  <!-- Form Inputs -->
+  <rect x="166" y="106" width="308" height="30" rx="6" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.2"/>
+  <rect x="166" y="148" width="148" height="30" rx="6" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.2"/>
+  <rect x="326" y="148" width="148" height="30" rx="6" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.2"/>
+  <rect x="166" y="190" width="148" height="30" rx="6" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.2"/>
+  <rect x="326" y="190" width="148" height="30" rx="6" fill="#D4AF37" fill-opacity="0.85"/>
+  <!-- Result Panel -->
+  <rect x="166" y="238" width="308" height="84" rx="8" fill="#0B0B0B" stroke="#D4AF37" stroke-opacity="0.3"/>
+  <text x="190" y="274" fill="#F5F1E8" font-family="Georgia, serif" font-size="16">Percentage &amp; Grade Output</text>
+  <text x="190" y="298" fill="#D4AF37" font-family="Arial, sans-serif" font-size="12" letter-spacing="1.5">REAL-TIME COMPUTATION</text>
+  <text x="320" y="343" text-anchor="middle" fill="#A3A3A3" font-family="Arial, sans-serif" font-size="10" letter-spacing="2.5">
+    GRADE CALCULATOR — SCREENSHOT PLACEHOLDER
+  </text>
+</svg>

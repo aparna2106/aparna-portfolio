@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Aparna K S — Full Stack Developer specializing in Java-based web application development and AI-integrated full stack solutions.">
+    <title>Aparna K S | Full Stack Developer</title>
+
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="./app.js"></script>
+    </body>
+
+</html>
+</head>
+
+<body>
+    <!-- Subtle Animated Gold Particle Canvas -->
+    <canvas id="goldParticles" aria-hidden="true"></canvas>
+
+    <!-- Top Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-container">
+            <a href="#home" class="brand-monogram" aria-label="Aparna K S — Back to Home">
+                <span class="monogram-frame">AKS</span>
+            </a>
+
+            <nav class="primary-nav" id="navMenu" aria-label="Primary Navigation">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <button type="button" class="hamburger-btn" id="menuToggle" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="navMenu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- =================================================================
+             HERO SECTION — Luxury Editorial Split
+             ================================================================= -->
+        <section id="home" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="availability-pill">
+                        <span class="availability-dot" aria-hidden="true"></span>
+                        <span>Open to Remote &amp; Hybrid Opportunities</span>
+                    </div>
+
+                    <p class="hero-role">Full Stack Developer</p>
+
+                    <h1 class="hero-title">
+                        <span class="title-ivory">Aparna</span>
+                        <span class="title-gold">K S</span>
+                    </h1>
+
+                    <p class="hero-tagline">Design. Develop. Innovate.</p>
+
+                    <p class="hero-intro" aria-live="polite">
+                        <span class="intro-prefix">Specializing in </span>
+                        <span class="typing-text" id="typingText">Java-based web application development</span><span
+                            class="typing-cursor" aria-hidden="true">|</span>
+                    </p>
+
+                    <div class="hero-cta-group">
+                        <a href="#projects" class="btn btn-gold">
+                            <span>Explore My Work</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14" />
+                                <path d="m12 5 7 7-7 7" />
+                            </svg>
+                        </a>
+
+                        <!--button type="button" class="btn btn-outline" id="downloadResumeBtn">-->
+                        <a href="./resume.pdf" download="Aparna_K_S_Resume.pdf" class="btn btn-outline">
+
+                            <span>Download Resume</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-links" aria-label="Verified Profiles and Contact">
+                        <a href="https://github.com/aparna2106" target="_blank" rel="noopener noreferrer"
+                            class="icon-link" aria-label="GitHub Profile">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+                            </svg>
+                            <span>GitHub</span>
+                        </a>
+
+                        <!-- LinkedIn link hidden until verified URL is provided -->
+
+                        <a href="mailto:aparnaks221@gmail.com" class="icon-link" aria-label="Email Aparna K S">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                            <span>aparnaks221@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="arch-frame-wrapper" id="heroPortrait">
+                        <div class="arch-frame">
+                            <img src="./assets/images/aparna.png" alt="Aparna K S — Portrait Placeholder" width="340"
+                                height="420">
+                        </div>
+                        <div class="arch-caption">
+                            <span class="caption-label">B.Tech IT Graduate</span>
+                            <span class="caption-divider" aria-hidden="true">&bull;</span>
+                            <span class="caption-label">Kerala, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             ABOUT ME SECTION
+             ================================================================= -->
+        <section id="about" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">01 &mdash; Profile</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="gold-rule" aria-hidden="true"></div>
+                </div>
+
+                <div class="about-layout">
+                    <div class="about-narrative">
+                        <p class="lead-paragraph">
+                            B.Tech graduate in Information Technology graduate with Professional experience in
+                            java-based web pplication development.
+
+                        </p>
+                        <p>
+                            Driven by adaptability and continuous curiosity, I am currently expanding my expertise in
+                            AI-integrated full stack development—combining classic software engineering principles with
+                            modern web architectures to deliver thoughtful, user-focused applications.
+                        </p>
+                    </div>
+
+                    <aside class="about-highlights" aria-label="Core Focus Areas">
+                        <div class="highlight-item">
+                            <span class="highlight-label">Foundation</span>
+                            <p>Java-Based Web Application Development</p>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-label">Strengths</span>
+                            <p>Analytical Problem-Solving &amp; Adaptability</p>
+                        </div>
+                        <div class="highlight-item">
+                            <span class="highlight-label">Current Focus</span>
+                            <p>AI-Integrated Full Stack Development</p>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             PROFESSIONAL EXPERIENCE & EDUCATION
+             ================================================================= -->
+        <section id="experience" class="experience-section">
+
+            <div class="experience-container">
+
+                <p class="experience-label">02 — CAREER</p>
+
+                <h2 class="experience-title">
+                    Professional Experience
+                </h2>
+
+                <div class="experience-divider"></div>
+
+                <div class="experience-grid">
+
+                    <!-- Servosys Solutions -->
+
+                    <article class="experience-card">
+
+                        <span class="experience-date">
+                            June 2021 – November 2021
+                        </span>
+
+                        <h3>Software Engineer Trainee</h3>
+
+                        <h4>Servosys Solutions</h4>
+
+                        <ul>
+                            <li>
+                                Maintained and enhanced Loan and Agricultural
+                                Loan modules in the Bank SBPO System.
+                            </li>
+
+                            <li>
+                                Implemented backend modifications using Java
+                                and Spring MVC based on banking requirements.
+                            </li>
+
+                            <li>
+                                Investigated and resolved date formatting
+                                and decimal precision issues.
+                            </li>
+
+                            <li>
+                                Supported database integration and financial
+                                data validation using Oracle.
+                            </li>
+
+                            <li>
+                                Collaborated with the Team Leader to test
+                                and maintain banking application functionalities.
+                            </li>
+                        </ul>
+
+                        <div class="experience-tags">
+                            <span>Java</span>
+                            <span>Spring MVC</span>
+                            <span>Oracle</span>
+                            <span>Debugging & Testing</span>
+                        </div>
+
+                    </article>
+
+                    <!-- Paranoia Systems -->
+
+                    <article class="experience-card">
+
+                        <span class="experience-date">
+                            December 2018 – May 2020
+                        </span>
+
+                        <h3>Junior Software Developer</h3>
+
+                        <h4>
+                            Paranoia Systems International Pvt Ltd
+                        </h4>
+
+                        <ul>
+                            <li>
+                                Developed and maintained School and
+                                Hospital Management Software.
+                            </li>
+
+                            <li>
+                                Contributed to Student, Staff and Fees
+                                Management modules supporting 1,200+ users.
+                            </li>
+
+                            <li>
+                                Worked on Patient Management, Appointment
+                                Scheduling and Billing modules.
+                            </li>
+
+                            <li>
+                                Implemented backend functionalities and
+                                frontend enhancements using Java, JSP,
+                                Servlets and jQuery.
+                            </li>
+
+                            <li>
+                                Investigated CV upload issues and contributed
+                                to application debugging and functional testing.
+                            </li>
+                        </ul>
+
+                        <div class="experience-tags">
+                            <span>Java</span>
+                            <span>JSP</span>
+                            <span>Servlets</span>
+                            <span>jQuery</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================================================
+             TECHNICAL SKILLS SECTION
+             ================================================================= -->
+        <section id="skills" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">03 &mdash; Capabilities</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="gold-rule" aria-hidden="true"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Frontend -->
+                    <article class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <polyline points="16 18 22 12 16 6" />
+                                    <polyline points="8 6 2 12 8 18" />
+                                </svg>
+                            </span>
+                            <h3>Frontend</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>jQuery</li>
+                        </ul>
+                    </article>
+
+                    <!-- Backend -->
+                    <article class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="7" rx="2" />
+                                    <rect x="2" y="14" width="20" height="7" rx="2" />
+                                    <line x1="6" y1="6.5" x2="6.01" y2="6.5" />
+                                    <line x1="6" y1="17.5" x2="6.01" y2="17.5" />
+                                </svg>
+                            </span>
+                            <h3>Backend</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li>Java</li>
+                            <li>Spring MVC</li>
+                            <li>JSP</li>
+                            <li>Servlets</li>
+                        </ul>
+                    </article>
+
+                    <!-- Database -->
+                    <article class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                    <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
+                                    <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
+                                </svg>
+                            </span>
+                            <h3>Database</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li>MySQL</li>
+                        </ul>
+                    </article>
+
+                    <!-- Developer Tools -->
+                    <article class="skill-card">
+                        <div class="skill-card-head">
+                            <span class="skill-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <path
+                                        d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                                </svg>
+                            </span>
+                            <h3>Developer Tools</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>Antigravity</li>
+                        </ul>
+                    </article>
+
+                    <!-- Current Learning -->
+                    <article class="skill-card skill-card-wide">
+                        <div class="skill-card-head">
+                            <span class="skill-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 2v4" />
+                                    <path d="m16.2 7.8 2.9-2.9" />
+                                    <path d="M18 12h4" />
+                                    <path d="m16.2 16.2 2.9 2.9" />
+                                    <path d="M12 18v4" />
+                                    <path d="m4.9 19.1 2.9-2.9" />
+                                    <path d="M2 12h4" />
+                                    <path d="m4.9 4.9 2.9 2.9" />
+                                </svg>
+                            </span>
+                            <h3>Current Learning</h3>
+                        </div>
+                        <ul class="skill-badges">
+                            <li>AI-Integrated Full Stack Development</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- =================================================================
+             FEATURED PROJECTS SECTION
+             ================================================================= -->
+        <section id="projects" class="featured-section">
+
+            <div class="featured-container">
+
+                <p class="featured-label">04 — PORTFOLIO</p>
+
+                <h2 class="featured-title">Featured Projects</h2>
+
+                <div class="featured-divider"></div>
+
+                <div class="featured-grid">
+
+                    <!-- School Management System -->
+
+                    <article class="featured-card">
+
+                        <h3>School Management System</h3>
+
+                        <p>
+                            A web-based application designed to automate
+                            school administration, including student
+                            registration, attendance tracking, fee
+                            management and academic records.
+                        </p>
+
+                        <div class="featured-tags">
+                            <span>Java</span>
+                            <span>JSP</span>
+                            <span>Servlets</span>
+                            <span>jQuery</span>
+                        </div>
+
+                    </article>
+
+                    <!-- Hospital Management System -->
+
+                    <article class="featured-card">
+
+                        <h3>Hospital Management System</h3>
+
+                        <p>
+                            A web-based application designed to streamline
+                            hospital operations, including patient
+                            registration, appointment scheduling,
+                            medical records, laboratory, pharmacy
+                            and billing.
+                        </p>
+
+                        <div class="featured-tags">
+                            <span>Java</span>
+                            <span>JSP</span>
+                            <span>Servlets</span>
+                            <span>jQuery</span>
+                        </div>
+
+                    </article>
+
+                    <!-- Bank SBPO System -->
+
+                    <article class="featured-card">
+
+                        <h3>Bank SBPO System</h3>
+
+                        <p>
+                            A banking management application supporting
+                            loan and agricultural loan operations.
+                            Contributed to backend enhancements,
+                            bug fixing, financial data accuracy
+                            and application maintenance.
+                        </p>
+
+                        <div class="featured-tags">
+                            <span>Java</span>
+                            <span>Spring MVC</span>
+                            <span>Oracle</span>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================================================
+             CONTACT SECTION
+             ================================================================= -->
+        <section id="contact" class="section reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">05 &mdash; Connect</span>
+                    <h2 class="section-title">Contact</h2>
+                    <div class="gold-rule" aria-hidden="true"></div>
+                </div>
+
+                <div class="contact-layout">
+                    <div class="contact-info">
+                        <p class="contact-lead">
+                            Open to remote and hybrid Full Stack Developer and Java engineering opportunities. Let's
+                            connect to discuss how I can contribute to your team.
+                        </p>
+
+                        <div class="contact-cards">
+                            <div class="contact-item">
+                                <span class="contact-label">Email</span>
+                                <div class="contact-value-row">
+                                    <a href="mailto:aparnaks221@gmail.com" id="emailValue">aparnaks221@gmail.com</a>
+                                    <button type="button" class="copy-btn" id="copyEmailBtn"
+                                        aria-label="Copy email address">Copy</button>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <span class="contact-label">GitHub</span>
+                                <a href="https://github.com/aparna2106" target="_blank" rel="noopener noreferrer">
+                                    github.com/aparna2106
+                                </a>
+                            </div>
+
+                            <!-- LinkedIn details hidden until verified URL is provided -->
+
+                            <div class="contact-item">
+
+                                <span class="contact-label">LinkedIn</span>
+
+                                <a href="https://www.linkedin.com/in/aparna-k-s-4642691aa/" target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Connect with me on LinkedIn
+
+                                </a>
+
+                            </div>
+
+                            <div class="contact-item">
+                                <span class="contact-label">Location</span>
+                                <p>Kerala, India (Remote &amp; Hybrid)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--<form class="contact-form" id="contactForm" novalidate>-->
+                    <form class="contact-form" id="contactForm">
+
+                        <div class="form-notice" role="note">
+                            Have a project or job opportunity?
+                            I'd love to hear from you.
+                            Fill in the details below to connect with me.
+                            Your email application will open to send the message.
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="senderName">Full Name</label>
+                                <input type="text" id="senderName" name="name" placeholder="Your name" required
+                                    minlength="2" autocomplete="name">
+                                <span class="field-error" id="nameError" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="senderEmail">Email Address</label>
+                                <input type="email" id="senderEmail" name="email" placeholder="you@example.com" required
+                                    autocomplete="email">
+                                <span class="field-error" id="emailError" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="senderSubject">Subject</label>
+                            <input type="text" id="senderSubject" name="subject"
+                                placeholder="Opportunity or inquiry subject" required minlength="3">
+                            <span class="field-error" id="subjectError" aria-live="polite"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="senderMessage">Message</label>
+                            <textarea id="senderMessage" name="message" rows="4"
+                                placeholder="Write your message here..." required minlength="10"></textarea>
+                            <span class="field-error" id="messageError" aria-live="polite"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-submit">Validate &amp; Preview Message</button>
+
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite" hidden></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =================================================================
+         FOOTER
+         ================================================================= -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="monogram-frame">AKS</span>
+                <p>&copy; <span id="copyrightYear">2026</span> Aparna K S. All rights reserved.</p>
+            </div>
+
+            <div class="footer-links" aria-label="Footer Links">
+                <a href="https://github.com/aparna2106" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <!-- LinkedIn link hidden until verified URL is provided -->
+                <a href="mailto:aparnaks221@gmail.com">Email</a>
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <span>Back to Top</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m18 15-6-6-6 6" />
+                </svg>
+            </a>
+        </div>
+    </footer>
+
+    <!-- =================================================================
+         PROJECT DETAILS MODAL
+         ================================================================= -->
+    <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" id="modalCloseBtn"
+                aria-label="Close project details">&times;</button>
+            <span class="section-eyebrow" id="modalIndex">Project 01</span>
+            <h3 class="modal-title" id="modalTitle">Project Title</h3>
+            <p class="modal-description" id="modalDescription"></p>
+
+            <h4 class="modal-label">Key Capabilities</h4>
+            <ul class="modal-list" id="modalHighlights"></ul>
+
+            <h4 class="modal-label">Technology Stack</h4>
+            <div class="tag-row" id="modalTech"></div>
+
+            <div class="modal-links" id="modalLinks"></div>
+        </div>
+    </div>
+
+    <!-- =================================================================
+         RESUME PLACEHOLDER MODAL
+         ================================================================= -->
+    <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle"
+        hidden>
+        <div class="modal-dialog modal-dialog-sm">
+            <button type="button" class="modal-close" id="resumeCloseBtn"
+                aria-label="Close resume notice">&times;</button>
+            <span class="section-eyebrow">Resume</span>
+            <h3 class="modal-title" id="resumeModalTitle">Resume File Placeholder</h3>
+            <p class="modal-description">
+                A dedicated PDF resume file has not been attached yet. You can save a print-ready copy of this
+                portfolio or reach out directly via email for the latest resume.
+            </p>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-gold" id="printPortfolioBtn">Print / Save as PDF</button>
+                <a href="mailto:aparnaks221@gmail.com?subject=Resume%20Request%20-%20Aparna%20K%20S"
+                    class="btn btn-outline">Request via Email</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Accessible Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
